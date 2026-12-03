@@ -1,6 +1,6 @@
 [project]
 name = "pdf-metadata-enhancer"
-version = "0.1.0"
+version = "1.0.0rc1"
 description = "Tools and workflows for enhancing PDF metadata for digital preservation and accessibility"
 authors = [
     {name = "Moritz Mähr", email = "moritz.maehr@unibas.ch"}

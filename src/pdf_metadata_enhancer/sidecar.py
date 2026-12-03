@@ -55,7 +55,7 @@ def create_sidecar(
 
     # Create provenance record
     sidecar_data = {
-        "version": "0.1.0",
+        "version": "1.0.0rc1",
         "timestamp": datetime.utcnow().isoformat() + "Z",
         "input": {"path": str(input_pdf_path), "sha256": input_hash},
         "output": {"path": str(output_pdf_path), "sha256": output_hash},

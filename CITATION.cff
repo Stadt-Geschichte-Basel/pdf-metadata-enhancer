@@ -17,9 +17,18 @@ repository-code: >-
   https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer
 url: 'https://dokumentation.stadtgeschichtebasel.ch/pdf-metadata-enhancer/'
 abstract: >-
-  Tools and workflows for enhancing PDF metadata for digital 
-  preservation and accessibility. This repository provides 
-  utilities to extract, validate, and enhance metadata in PDF 
-  documents to comply with preservation standards and improve 
-  accessibility for research and archival purposes.
+  A command-line tool that embeds canonical bibliographic metadata,
+  fetched from DOIs, into PDF files (InfoDict and XMP Dublin Core).
+  It writes provenance sidecar files for digital preservation and
+  accessibility. The repository includes a harvested metadata
+  snapshot of the Stadt.Geschichte.Basel DOIs.
+keywords:
+  - Basel
+  - Stadt.Geschichte.Basel
+  - urban history
+  - PDF metadata
+  - digital preservation
+version: 1.0.0-rc.1
+date-released: '2026-12-03'
+repository: 'https://forschung.stadtgeschichtebasel.ch'
 license: AGPL-3.0

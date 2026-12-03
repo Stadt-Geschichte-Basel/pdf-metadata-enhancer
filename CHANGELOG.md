@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/compare/...HEAD)
+## [1.0.0-rc.1](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases/tag/v1.0.0-rc.1) - 2026-12-03
 
 ### Added
 
@@ -21,6 +21,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhanced project structure documentation
 - Updated TODO.md to reflect completed work
 
+### Changed
+
+- Sorted SGB metadata snapshot and DOI list case-insensitively
+- Fixed data license badge and prepared Zenodo archival metadata
+
 ### Documentation
 
 - Docs for Zenodo added
@@ -33,15 +38,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support for CSV, TSV, and JSONL input formats
 - PDF InfoDict and XMP metadata embedding
 - Provenance tracking with sidecar JSON files
-
-## [0.0.2](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/compare/v0.0.1...v0.0.2) - 2020-02-26
-
-### Documentation
-
-- ...
-
-## [0.0.1](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases/tag/v0.0.1) - 2020-01-13
-
-### Features
-
-- ...

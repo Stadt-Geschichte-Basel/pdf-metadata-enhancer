@@ -57,7 +57,7 @@ def test_create_sidecar():
         with open(sidecar_path) as f:
             data = json.load(f)
 
-        assert data["version"] == "0.1.0"
+        assert data["version"] == "1.0.0rc1"
         assert "timestamp" in data
         assert data["doi"] == "10.1234/test"
         assert data["metadata"]["title"] == "Test Document"

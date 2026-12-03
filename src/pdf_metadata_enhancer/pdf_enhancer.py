@@ -101,7 +101,7 @@ def enhance_pdf_metadata(
                 pdf.docinfo["/Copyright"] = copyright_text
 
             # Add producer info
-            pdf.docinfo["/Producer"] = "pdf-metadata-enhancer/0.1.0"
+            pdf.docinfo["/Producer"] = "pdf-metadata-enhancer/1.0.0rc1"
 
         # Save enhanced PDF
         if verbose:

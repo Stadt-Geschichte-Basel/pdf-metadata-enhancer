@@ -30,7 +30,6 @@ This file tracks all TODO items identified in the repository during initializati
 
 ### From README.md (Zenodo Integration)
 
-- [ ] **Replace GITHUB_REPO_ID**: Line 10 - Replace with actual GitHub repository ID from `https://api.github.com/repos/Stadt-Geschichte-Basel/pdf-metadata-enhancer`
 - [ ] **Replace ZENODO_RECORD**: Multiple lines (36-44, 49) - Replace with actual Zenodo DOI record ID once repository is archived on Zenodo
 
 ### From Repository Files
