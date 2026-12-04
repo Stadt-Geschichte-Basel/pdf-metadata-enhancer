@@ -138,7 +138,7 @@ The tool embeds the following metadata fields from CSL-JSON into PDFs:
 
 ```json
 {
-	"version": "1.0.0rc1",
+	"version": "1.0.0",
 	"timestamp": "2023-03-15T10:30:00.000Z",
 	"input": {
 		"path": "data/raw/document.pdf",
