@@ -18,7 +18,7 @@ Specification: Quarto stack. This file keeps the sections that apply here.
 
 - Use [SemVer 2.0.0](https://semver.org/) for versions.
 - Use [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages.
-- Use [Contributor Covenant 3.0](https://www.contributor-covenant.org/version/3/0/code_of_conduct/) as `CODE_OF_CONDUCT.md`.
+- Use [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/) as `CODE_OF_CONDUCT.md`.
 - Code license: AGPL-3.0. Data license: CC BY 4.0.
 
 ## 3. Code

@@ -215,7 +215,7 @@ def main():
     ok, failures = asyncio.run(gather_csl(dois_sorted, prov, concurrency=args.concurrency))
 
     # sort JSON by 'id'
-    ok_sorted = sorted(ok, key=lambda x: x.get("id", "").lower())
+    ok_sorted = sorted(ok, key=lambda x: str(x.get("id", "")).lower())
 
     # 5) Write JSON array
     args.out_json.write_text(json.dumps(ok_sorted, ensure_ascii=False, indent=2), encoding="utf-8")
