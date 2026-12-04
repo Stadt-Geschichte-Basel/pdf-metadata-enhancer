@@ -8,7 +8,8 @@ A CLI tool to embed canonical metadata from DOIs into PDF files for digital pres
 [![Code license](https://img.shields.io/badge/Code-AGPL--3.0-orange)](LICENSE-AGPL.md)
 [![Data license](https://img.shields.io/badge/Data-CC_BY_4.0-green)](LICENSE-CCBY.md)
 
-<!-- [![DOI](https://zenodo.org/badge/1066485220.svg)](https://zenodo.org/badge/latestdoi/1066485220) -->
+[![DOI](https://zenodo.org/badge/1066485220.svg)](https://doi.org/10.5281/zenodo.24838251)
+[![Latest release](https://img.shields.io/github/v/release/Stadt-Geschichte-Basel/pdf-metadata-enhancer?include_prereleases)](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases)
 
 ## Quick Start
 
