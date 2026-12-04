@@ -113,7 +113,6 @@ async def gather_pages(urls: list[str]) -> dict[str, str]:
     async with aiohttp.ClientSession(
         timeout=timeout, headers={"User-Agent": USER_AGENT}
     ) as session:
-        # maintain URL association while still benefiting from concurrency
         results = await asyncio.gather(
             *[fetch_text(session, u) for u in urls], return_exceptions=True
         )
@@ -203,20 +202,24 @@ def main():
             prov.setdefault(doi, []).append((page, origin, detail))
 
     # 3) Unique sorted DOI list
-    dois_sorted = sorted(prov.keys())
+    dois_sorted = sorted(prov.keys(), key=str.lower)
     if not dois_sorted:
         print("No DOIs found.", file=sys.stderr)
         sys.exit(1)
 
+    # sort before writing
     args.out_dois.write_text("\n".join(dois_sorted) + "\n", encoding="utf-8")
     print(f"Wrote {len(dois_sorted)} unique DOIs -> {args.out_dois}")
 
     # 4) Fetch CSL JSON concurrently
     ok, failures = asyncio.run(gather_csl(dois_sorted, prov, concurrency=args.concurrency))
 
+    # sort JSON by 'id'
+    ok_sorted = sorted(ok, key=lambda x: str(x.get("id", "")).lower())
+
     # 5) Write JSON array
-    args.out_json.write_text(json.dumps(ok, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"OK: {len(ok)} records -> {args.out_json}")
+    args.out_json.write_text(json.dumps(ok_sorted, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"OK: {len(ok_sorted)} records -> {args.out_json}")
 
     # 6) Failure report
     if failures:

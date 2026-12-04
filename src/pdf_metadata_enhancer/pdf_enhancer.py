@@ -69,7 +69,7 @@ def enhance_pdf_metadata(
             )
 
         # Update PDF Info dictionary
-        with pdf.open_metadata() as meta:
+        with pdf.open_metadata(set_pikepdf_as_editor=False) as meta:
             # Dublin Core metadata
             if title:
                 meta["dc:title"] = title
@@ -101,7 +101,9 @@ def enhance_pdf_metadata(
                 pdf.docinfo["/Copyright"] = copyright_text
 
             # Add producer info
-            pdf.docinfo["/Producer"] = "pdf-metadata-enhancer/0.1.0"
+            producer = "pdf-metadata-enhancer/1.0.0rc1"
+            pdf.docinfo["/Producer"] = producer
+            meta["pdf:Producer"] = producer
 
         # Save enhanced PDF
         if verbose:
