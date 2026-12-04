@@ -25,7 +25,7 @@ def fetch_metadata_from_doi(doi: str, verbose: bool = False) -> dict[str, Any] |
     # Request CSL-JSON format
     headers = {
         "Accept": "application/vnd.citationstyles.csl+json",
-        "User-Agent": "pdf-metadata-enhancer/1.0.0rc1 (https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer)",
+        "User-Agent": "pdf-metadata-enhancer/1.0.0 (https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer)",
     }
 
     try:
