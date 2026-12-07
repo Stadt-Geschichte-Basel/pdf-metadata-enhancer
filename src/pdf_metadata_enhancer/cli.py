@@ -12,7 +12,7 @@ from .sidecar import create_sidecar
 
 
 @click.group()
-@click.version_option(version="1.0.0rc1")
+@click.version_option(version="1.0.0")
 def cli():
     """CLI tool to embed canonical metadata into PDFs using DOIs."""
     pass

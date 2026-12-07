@@ -8,7 +8,9 @@ A CLI tool to embed canonical metadata from DOIs into PDF files for digital pres
 [![Code license](https://img.shields.io/badge/Code-AGPL--3.0-orange)](LICENSE-AGPL.md)
 [![Data license](https://img.shields.io/badge/Data-CC_BY_4.0-green)](LICENSE-CCBY.md)
 
-<!-- [![DOI](https://zenodo.org/badge/1066485220.svg)](https://zenodo.org/badge/latestdoi/1066485220) -->
+[![DOI](https://zenodo.org/badge/1066485220.svg)](https://doi.org/10.5281/zenodo.24838251)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer)
+[![Latest release](https://img.shields.io/github/v/release/Stadt-Geschichte-Basel/pdf-metadata-enhancer?include_prereleases)](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases)
 
 ## Quick Start
 
@@ -138,7 +140,7 @@ The tool embeds the following metadata fields from CSL-JSON into PDFs:
 
 ```json
 {
-	"version": "1.0.0rc1",
+	"version": "1.0.0",
 	"timestamp": "2023-03-15T10:30:00.000Z",
 	"input": {
 		"path": "data/raw/document.pdf",
@@ -283,25 +285,26 @@ uv run python3 src/scripts/get_metadata.py \
 2. **Metadata** (`metadata.json`): Array of CSL-JSON objects
 3. **Failure report** (`failed_dois_report.txt`): Errors with provenance information
 
-<!-- ## Citation
+## Citation
 
-These tools are openly available to everyone and can be used for any research or educational purpose. If you use this tool in your research, please cite as specified in `CITATION.cff`. The following citation formats are also available through _Zenodo_:
-
-- [BibTeX](https://zenodo.org/record/ZENODO_RECORD/export/hx)
-- [CSL](https://zenodo.org/record/ZENODO_RECORD/export/csl)
-- [DataCite](https://zenodo.org/record/ZENODO_RECORD/export/dcite4)
-- [Dublin Core](https://zenodo.org/record/ZENODO_RECORD/export/xd)
-- [DCAT](https://zenodo.org/record/ZENODO_RECORD/export/dcat)
-- [JSON](https://zenodo.org/record/ZENODO_RECORD/export/json)
-- [JSON-LD](https://zenodo.org/record/ZENODO_RECORD/export/schemaorg_jsonld)
-- [GeoJSON](https://zenodo.org/record/ZENODO_RECORD/export/geojson)
-- [MARCXML](https://zenodo.org/record/ZENODO_RECORD/export/xm)
-
-_Zenodo_ provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
+These tools are openly available to everyone and can be used for any research or educational purpose. If you use this tool in your research, please cite as specified in `CITATION.cff`. The concept DOI [10.5281/zenodo.24838251](https://doi.org/10.5281/zenodo.24838251) always resolves to the latest version. Request a citation format through DOI content negotiation:
 
 ```bash
-curl -i https://zenodo.org/api/records/ZENODO_RECORD
-``` -->
+# BibTeX
+curl -LH "Accept: application/x-bibtex" https://doi.org/10.5281/zenodo.24838251
+
+# CSL JSON
+curl -LH "Accept: application/vnd.citationstyles.csl+json" https://doi.org/10.5281/zenodo.24838251
+
+# DataCite XML
+curl -LH "Accept: application/vnd.datacite.datacite+xml" https://doi.org/10.5281/zenodo.24838251
+```
+
+_Zenodo_ also provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/). The following command returns the metadata for the most recent version:
+
+```bash
+curl -iL https://zenodo.org/api/records/24838251
+```
 
 ## Additional Documentation
 
