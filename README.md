@@ -9,6 +9,7 @@ A CLI tool to embed canonical metadata from DOIs into PDF files for digital pres
 [![Data license](https://img.shields.io/badge/Data-CC_BY_4.0-green)](LICENSE-CCBY.md)
 
 [![DOI](https://zenodo.org/badge/1066485220.svg)](https://doi.org/10.5281/zenodo.24838251)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer)
 [![Latest release](https://img.shields.io/github/v/release/Stadt-Geschichte-Basel/pdf-metadata-enhancer?include_prereleases)](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases)
 
 ## Quick Start
@@ -284,25 +285,24 @@ uv run python3 src/scripts/get_metadata.py \
 2. **Metadata** (`metadata.json`): Array of CSL-JSON objects
 3. **Failure report** (`failed_dois_report.txt`): Errors with provenance information
 
-<!-- ## Citation
+## Citation
 
 These tools are openly available to everyone and can be used for any research or educational purpose. If you use this tool in your research, please cite as specified in `CITATION.cff`. The following citation formats are also available through _Zenodo_:
 
-- [BibTeX](https://zenodo.org/record/ZENODO_RECORD/export/hx)
-- [CSL](https://zenodo.org/record/ZENODO_RECORD/export/csl)
-- [DataCite](https://zenodo.org/record/ZENODO_RECORD/export/dcite4)
-- [Dublin Core](https://zenodo.org/record/ZENODO_RECORD/export/xd)
-- [DCAT](https://zenodo.org/record/ZENODO_RECORD/export/dcat)
-- [JSON](https://zenodo.org/record/ZENODO_RECORD/export/json)
-- [JSON-LD](https://zenodo.org/record/ZENODO_RECORD/export/schemaorg_jsonld)
-- [GeoJSON](https://zenodo.org/record/ZENODO_RECORD/export/geojson)
-- [MARCXML](https://zenodo.org/record/ZENODO_RECORD/export/xm)
+- [BibTeX](https://zenodo.org/records/24838251/export/hx)
+- [CSL](https://zenodo.org/records/24838251/export/csl)
+- [DataCite](https://zenodo.org/records/24838251/export/dcite4)
+- [Dublin Core](https://zenodo.org/records/24838251/export/xd)
+- [DCAT](https://zenodo.org/records/24838251/export/dcat)
+- [JSON](https://zenodo.org/records/24838251/export/json)
+- [JSON-LD](https://zenodo.org/records/24838251/export/schemaorg_jsonld)
+- [MARCXML](https://zenodo.org/records/24838251/export/xm)
 
 _Zenodo_ provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
 
 ```bash
-curl -i https://zenodo.org/api/records/ZENODO_RECORD
-``` -->
+curl -i https://zenodo.org/api/records/24838251
+```
 
 ## Additional Documentation
 
