@@ -287,21 +287,23 @@ uv run python3 src/scripts/get_metadata.py \
 
 ## Citation
 
-These tools are openly available to everyone and can be used for any research or educational purpose. If you use this tool in your research, please cite as specified in `CITATION.cff`. The following citation formats are also available through _Zenodo_:
-
-- [BibTeX](https://zenodo.org/records/24838251/export/hx)
-- [CSL](https://zenodo.org/records/24838251/export/csl)
-- [DataCite](https://zenodo.org/records/24838251/export/dcite4)
-- [Dublin Core](https://zenodo.org/records/24838251/export/xd)
-- [DCAT](https://zenodo.org/records/24838251/export/dcat)
-- [JSON](https://zenodo.org/records/24838251/export/json)
-- [JSON-LD](https://zenodo.org/records/24838251/export/schemaorg_jsonld)
-- [MARCXML](https://zenodo.org/records/24838251/export/xm)
-
-_Zenodo_ provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
+These tools are openly available to everyone and can be used for any research or educational purpose. If you use this tool in your research, please cite as specified in `CITATION.cff`. The concept DOI [10.5281/zenodo.24838251](https://doi.org/10.5281/zenodo.24838251) always resolves to the latest version. Request a citation format through DOI content negotiation:
 
 ```bash
-curl -i https://zenodo.org/api/records/24838251
+# BibTeX
+curl -LH "Accept: application/x-bibtex" https://doi.org/10.5281/zenodo.24838251
+
+# CSL JSON
+curl -LH "Accept: application/vnd.citationstyles.csl+json" https://doi.org/10.5281/zenodo.24838251
+
+# DataCite XML
+curl -LH "Accept: application/vnd.datacite.datacite+xml" https://doi.org/10.5281/zenodo.24838251
+```
+
+_Zenodo_ also provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/). The following command returns the metadata for the most recent version:
+
+```bash
+curl -iL https://zenodo.org/api/records/24838251
 ```
 
 ## Additional Documentation
