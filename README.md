@@ -1,6 +1,6 @@
 # pdf-metadata-enhancer
 
-A CLI tool to embed canonical metadata from DOIs into PDF files for digital preservation and accessibility. This tool fetches bibliographic metadata using DOI content negotiation and embeds it into PDF InfoDict and XMP (Dublin Core) fields.
+A CLI tool to embed canonical metadata from DOIs into PDF files for digital preservation. This tool fetches bibliographic metadata using DOI content negotiation and embeds it into PDF InfoDict and XMP (Dublin Core) fields.
 
 [![GitHub issues](https://img.shields.io/github/issues/Stadt-Geschichte-Basel/pdf-metadata-enhancer.svg)](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/issues)
 [![GitHub forks](https://img.shields.io/github/forks/Stadt-Geschichte-Basel/pdf-metadata-enhancer.svg)](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/network)
@@ -11,6 +11,20 @@ A CLI tool to embed canonical metadata from DOIs into PDF files for digital pres
 [![DOI](https://zenodo.org/badge/1066485220.svg)](https://doi.org/10.5281/zenodo.24838251)
 [![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer)
 [![Latest release](https://img.shields.io/github/v/release/Stadt-Geschichte-Basel/pdf-metadata-enhancer?include_prereleases)](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases)
+
+## Archive and reuse
+
+This tool embeds DOI metadata into PDF files.
+
+- **Status:** The project closes on 31 December 2026. This repository is a read-only archive. There is no maintenance or support after that date.
+- **Final release:** [v1.0.0](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases/tag/v1.0.0). Concept DOI: [10.5281/zenodo.24838251](https://doi.org/10.5281/zenodo.24838251). Later documentation commits on `main` do not change this release.
+- **Get it:** Download the release from GitHub or Zenodo. You can fork it under the licences below.
+- **Cite it:** Use [CITATION.cff](CITATION.cff).
+- **Install and use:** See [Installation](#installation) and [Usage](#usage).
+- **Dependencies:** The tool needs Python 3.11 or higher, `uv`, and the packages in `pyproject.toml`. It needs network access to `doi.org`. Check all dependencies before reuse.
+- **Known limits:** Metadata enhancement alone does not make a PDF accessible. The tool adds no tags, document language, or reading order.
+- **Accessibility:** See the [accessibility statement](https://github.com/Stadt-Geschichte-Basel/.github/blob/main/ACCESSIBILITY.md).
+- **Contact:** info@stadtgeschichtebasel.ch. The address is expected to work until the end of 2031. There is no guarantee of a response.
 
 ## Quick Start
 
@@ -308,23 +322,14 @@ curl -iL https://zenodo.org/api/records/24838251
 
 ## Additional Documentation
 
-- **[Contributing](CONTRIBUTING.md)**: Guidelines for contributing to this project
+- **[Contributing](CONTRIBUTING.md)**: Archive notice
 - **[Changelog](CHANGELOG.md)**: Version history and changes
-- **[Security](SECURITY.md)**: Security policy and vulnerability reporting
-- **[Code of Conduct](CODE_OF_CONDUCT.md)**: Community guidelines
+- **[Security](SECURITY.md)**: Security policy for the archive
+- **[Code of Conduct](CODE_OF_CONDUCT.md)**: Community guidelines (not enforced after closure)
 
 ## Support
 
-This project is maintained by [@Stadt-Geschichte-Basel](https://github.com/Stadt-Geschichte-Basel). Please understand that we can't provide individual support via email. We also believe that help is much more valuable when it's shared publicly, so more people can benefit from it.
-
-| Type                                   | Platforms                                                                                         |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| 🚨 **Bug Reports**                     | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/issues)    |
-| 📊 **Report bad data**                 | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/issues)    |
-| 📚 **Docs Issue**                      | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/issues)    |
-| 🎁 **Feature Requests**                | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/issues)    |
-| 🔒 **Report a security vulnerability** | See [SECURITY.md](SECURITY.md)                                                                    |
-| 💬 **General Questions**               | [GitHub Discussions](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/discussions) |
+There is no maintenance or support. See [Archive and reuse](#archive-and-reuse).
 
 ## Stadt-Geschichte-Basel (SGB) Dataset
 
@@ -372,14 +377,6 @@ The script:
 3. Creates a DOI list, metadata file, and failure report
 4. Supports concurrent fetching for better performance
 
-## Roadmap
-
-No changes are currently planned.
-
-## Contributing
-
-All contributions to this repository are welcome! If you find errors or problems with the data, or if you want to add new data or features, please open an issue or pull request. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
-
 ## Versioning
 
 We use [SemVer](http://semver.org/) for versioning. The available versions are listed in the [tags on this repository](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/tags).
@@ -394,4 +391,6 @@ See also the list of [contributors](https://github.com/Stadt-Geschichte-Basel/pd
 
 The data in this repository is released under the Creative Commons Attribution 4.0 International (CC BY 4.0) License - see the [LICENSE-CCBY](LICENSE-CCBY.md) file for details. By using this data, you agree to give appropriate credit to the original author(s) and to indicate if any modifications have been made.
 
-The code in this repository is released under the GNU Affero General Public License v3.0 - see the [LICENSE-AGPL](LICENSE-AGPL.md) file for details. By using this code, you agree to make any modifications available under the same license.
+The code in this repository is released under the GNU Affero General Public License v3.0 (AGPL-3.0; version 3; the repository does not specify -only or -or-later) - see the [LICENSE-AGPL](LICENSE-AGPL.md) file for details. By using this code, you agree to make any modifications available under the same license.
+
+The vendored `sgb-theme` Quarto extension includes Euclid Circular B fonts. Third parties need their own font licence.
