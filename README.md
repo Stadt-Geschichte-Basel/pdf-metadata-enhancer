@@ -16,7 +16,7 @@ A CLI tool to embed canonical metadata from DOIs into PDF files for digital pres
 
 This tool embeds DOI metadata into PDF files.
 
-- **Status:** The project closes on 31 December 2026. This repository is a read-only archive. There is no maintenance or support after that date.
+- **Status:** The project closed on 31 December 2026. This repository is a read-only archive. There is no maintenance or support after that date.
 - **Final release:** [v1.0.0](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases/tag/v1.0.0). Concept DOI: [10.5281/zenodo.24838251](https://doi.org/10.5281/zenodo.24838251). Later documentation commits on `main` do not change this release.
 - **Get it:** Download the release from GitHub or Zenodo. You can fork it under the licences below.
 - **Cite it:** Use [CITATION.cff](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/blob/main/CITATION.cff).
