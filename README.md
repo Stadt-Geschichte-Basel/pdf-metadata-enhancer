@@ -19,7 +19,7 @@ This tool embeds DOI metadata into PDF files.
 - **Status:** The project closes on 31 December 2026. This repository is a read-only archive. There is no maintenance or support after that date.
 - **Final release:** [v1.0.0](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/releases/tag/v1.0.0). Concept DOI: [10.5281/zenodo.24838251](https://doi.org/10.5281/zenodo.24838251). Later documentation commits on `main` do not change this release.
 - **Get it:** Download the release from GitHub or Zenodo. You can fork it under the licences below.
-- **Cite it:** Use [CITATION.cff](CITATION.cff).
+- **Cite it:** Use [CITATION.cff](https://github.com/Stadt-Geschichte-Basel/pdf-metadata-enhancer/blob/main/CITATION.cff).
 - **Install and use:** See [Installation](#installation) and [Usage](#usage).
 - **Dependencies:** The tool needs Python 3.11 or higher, `uv`, and the packages in `pyproject.toml`. It needs network access to `doi.org`. Check all dependencies before reuse.
 - **Known limits:** Metadata enhancement alone does not make a PDF accessible. The tool adds no tags, document language, or reading order.
